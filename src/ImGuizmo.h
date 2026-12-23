@@ -105,6 +105,8 @@ void EditTransform(const Camera& camera, matrix_t& matrix)
 #endif
 #pragma once
 
+#include "../../sokol-imgui/src-docking/imgui.h"
+
 #ifdef USE_IMGUI_API
 #include "../../sokol-imgui/src-docking/imconfig.h"
 #endif

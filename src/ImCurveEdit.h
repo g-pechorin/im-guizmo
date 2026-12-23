@@ -25,7 +25,7 @@
 //
 #pragma once
 #include <stdint.h>
-#include "imgui.h"
+#include "../../sokol-imgui/src-docking/imgui.h"
 
 struct ImRect;
 

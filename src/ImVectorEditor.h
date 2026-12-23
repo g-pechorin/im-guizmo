@@ -1,6 +1,6 @@
 #pragma once
 
-#include "imgui.h"
+#include "../../sokol-imgui/src-docking/imgui.h"
 
 #include <string>
 #include <vector>

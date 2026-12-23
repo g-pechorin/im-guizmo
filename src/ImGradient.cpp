@@ -24,8 +24,8 @@
 // SOFTWARE.
 //
 #include "ImGradient.h"
-#include "imgui.h"
-#include "imgui_internal.h"
+#include "../../sokol-imgui/src-docking/imgui.h"
+#include "../../sokol-imgui/src-docking/imgui_internal.h"
 
 namespace ImGradient
 {
